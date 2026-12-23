@@ -171,3 +171,6 @@ pyproject.toml         # package and `unitree-go2-controller` script
 
 Built by Sahas Eashan during the Robotics Engineering internship at WSO2 (now Choreo Labs), 2025–26.
 
+## License
+
+Apache-2.0, see [LICENSE](LICENSE).
